@@ -1,9 +1,6 @@
 /******************************************************************************
 
-                              Online C++ Compiler.
-               Code, Compile, Run and Debug C++ program online.
-Write your code in this editor and press "Run" button to compile and execute it.
-
+Sentencia Switch en lenguaje C++
 *******************************************************************************/
 
 #include <iostream>
@@ -24,6 +21,6 @@ int main()
         default: cout<<"No esta dentro del rango permitido"; break;
         
     }
-
+    getch();
     return 0;
 }
